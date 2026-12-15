@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: digital-library
+  datasource:
+    url: jdbc:postgresql://localhost:5432/digital_library
+    username: library_user
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
